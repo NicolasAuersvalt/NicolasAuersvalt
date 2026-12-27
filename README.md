@@ -2,26 +2,40 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=EC8404&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Nícolas+Auersvalt!;" />
 </h1>
 <div align="center">
-    
+
 ![Estatísticas](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/NicolasAuersvalt/Competitive-Programming/main/stats.json)
- 
- 📚 I’m currently studying **Computer Engineering** at **Federal University of Technology - Paraná (Curitiba)**
 
- 🌱 I’m currently learning **Competitive Programming** and **ROS2 (PX4)**
+ 📚 I’m a **Computer Engineering** student at **Federal University of Technology - Paraná (UTFPR, Curitiba)**, graduating in July 2028
 
- ♟ I have experience with Embedded Systems (Unmanned Aerial Vehicle), Computer Vision and Simulation (Gazebo).
+ 🔬 Undergraduate research: **human action recognition on embedded hardware for drone control**, comparing **YOLO26 and YOLOv8** on a custom dataset
 
- 🤖 My Robotic Projects: [CriminalPlotter](https://github.com/NicolasAuersvalt/CriminalPlotter) - [Arboretum 樹木園](https://github.com/NicolasAuersvalt/UTFPR/tree/main/1%20Periodo/Lab_Eletr%C3%B4nica/Arboretum) - [mePed V2](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/MePad) - [WitBot](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/WitBot) - [CyberSpider](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/Cyber_aranha) - [ATJ-23](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/ATJ-23) - [whiteBerry](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/whiteBerry) 
+ 💼 Former **Software Development Intern** at Grupo Pinho: Python/Selenium automations, APIs and SQL databases
 
- 🖥 My Software Projects: [WebApp](https://webappauersvalt.streamlit.app/) - [Lambda Laboratory](https://auersvaltcomputacaografica.streamlit.app/) - [Stocky](https://stockyapp.streamlit.app/)
+ ♟ Experience with Embedded Systems (Unmanned Aerial Vehicle), Computer Vision, Simulation (Gazebo) and **300+ competitive programming problems** solved
+
+ 🤖 My Robotic Projects: [CriminalPlotter](https://github.com/NicolasAuersvalt/CriminalPlotter) - [Arboretum 樹木園](https://github.com/NicolasAuersvalt/UTFPR/tree/main/1%20Periodo/Lab_Eletr%C3%B4nica/Arboretum) - [mePed V2](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/MePad) - [WitBot](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/WitBot) - [CyberSpider](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/Cyber_aranha) - [ATJ-23](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/ATJ-23) - [whiteBerry](https://github.com/NicolasAuersvalt/Projects/tree/main/Rob%C3%B3tica/whiteBerry)
+
+</div>
+
+<h2 align="center">🚀 Featured Software Projects 🚀</h2>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Stocky](https://github.com/NicolasAuersvalt/Stocky) | Inventory control for companies with multiple sellers, with per-user login and access levels ([live demo](https://stockyapp.streamlit.app/)) | Python, Streamlit, MySQL |
+| [SparkUFPR](https://github.com/NicolasAuersvalt/SparkUFPR) | Mobile crowd sensing from Wi-Fi Syslog events: occupancy, dwell time and origin–destination flows, with a real-time dashboard | Python, UDP sockets, SQLite, Streamlit |
+| [WebAppIris](https://github.com/NicolasAuersvalt/webAppIris) | Clustering and dimensionality reduction on the Iris dataset (KMeans, PCA, hierarchical clustering) | Python, scikit-learn, Pandas |
+| [LambdaLabs](https://github.com/NicolasAuersvalt/LambdaLabs) | Interactive lab: computer graphics, Hill cipher and shortest paths in graphs ([live demo](https://lambdalabs.streamlit.app/)) | Python, Streamlit, NetworkX, Plotly |
+| [Competitive-Programming](https://github.com/NicolasAuersvalt/Competitive-Programming) | Solutions from contests and training | C++ |
+
+<div align="center">
 
 <h2 align="center">⚡ Recognitions ⚡</h2>
 
 🥉 **Third Place (Bronze Trophy)** CBR 2025 (GralhaBots) - Flying Robots League
 
-🎖️ **First Problem Solved** - UTF.c 2025 (Magna)
+🎖️ **First Problem Solved** - UTF.c 2025 (Magna, 6th overall)
 
-🎖️ **First Problem Solved** - UTF.c 2024 (Magna)
+🎖️ **First Problem Solved** - UTF.c 2024 (Magna, 7th overall)
 
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
@@ -40,7 +54,7 @@
     <img align="left" width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasAuersvalt&layout=compact&theme=dark" />
   </a>
   <img width="42%" src="https://github-readme-streak-stats.herokuapp.com/?user=NicolasAuersvalt&theme=dark" alt="NicolasAuersvalt" />
-  
+
 </div>
 
 <br/><br/>
@@ -57,8 +71,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&width=100"/>
 </p>
 
-<div align="center"> 
-  <a href="mailto:nicolasauersvalt@icloud.com">
+<div align="center">
+  <a href="mailto:nicolasauersvalt@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
   </a>
   <a href="https://www.linkedin.com/in/nicolas-auersvalt/" target="_blank">
