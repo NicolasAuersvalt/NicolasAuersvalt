@@ -1,11 +1,13 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=EC8404&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Nícolas+Auersvalt!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=3FB950&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Nícolas+Auersvalt!;" />
 </h1>
 <div align="center">
 
 ![Estatísticas](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/NicolasAuersvalt/Competitive-Programming/main/stats.json)
 
  📚 I’m a **Computer Engineering** student at **Federal University of Technology - Paraná (UTFPR, Curitiba)**, graduating in July 2028
+
+ 🌐 Portfolio: **[nicolasauersvalt.github.io](https://nicolasauersvalt.github.io)**
 
  🔬 Undergraduate research: **human action recognition on embedded hardware for drone control**, comparing **YOLO26 and YOLOv8** on a custom dataset
 
@@ -78,7 +80,7 @@
   <a href="https://www.linkedin.com/in/nicolas-auersvalt/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
   </a>
-  <a href="https://blushing-tractor-81c.notion.site/N-colas-Portfolio-de06859037a146efa52d0ca7f7916dbe?pvs=4" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
+  <a href="https://nicolasauersvalt.github.io" target="_blank">
+     <img src="https://img.shields.io/badge/Portfolio-2EA043?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
   </a>
 </div>
